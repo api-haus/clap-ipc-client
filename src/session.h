@@ -97,7 +97,6 @@ private:
     std::uint32_t capacity_ = 0;
     std::uint32_t slot_size_ = 0;
     std::uint32_t next_request_id_ = 1;
-    std::uint32_t last_sample_time_ = 0;
     std::uint64_t clock_window_start_ns_ = 0;
     std::uint64_t clock_anchor_frame_ = 0;
     std::uint64_t clock_frame_ = 0;

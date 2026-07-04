@@ -548,11 +548,6 @@ MrPushResult MrSession::pushStamped(MrEvent ev)
     {
         return MR_PUSH_NO_SESSION;
     }
-    if (ev.sample_time < last_sample_time_)
-    {
-        ev.sample_time = last_sample_time_;
-    }
-    last_sample_time_ = ev.sample_time;
     return ring_->push(ev);
 }
 
